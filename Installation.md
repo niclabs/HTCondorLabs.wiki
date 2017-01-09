@@ -18,7 +18,7 @@ Ubuntu will try to update Condor to Condor 8.5.8, that is a relatively new relea
 You should now have Condor installed with a personal configuration! 
 
 Condor creates a 'condor' user for running jobs. Check that the user was added by typing `tail /etc/passwd | grep condor`.
-Condor configuration files should be in /etc/condor. There should be a file called 'condor_config', a folder called 'config.d' and other things. condor_config have all universal configurations of Condor. You should not modify this file because it may be replaced by other one in an update. config.d is the local configuration file folder, every local configuration should be made here. Follow the Configuration section in this wiki to learn more.
+Condor configuration files should be in /etc/condor. There should be a file called 'condor_config', a folder called 'config.d' and other things. condor_config have all universal configurations of Condor. You should not modify this file because it may be replaced by other one in an update. config.d is the local configuration file folder, every local configuration should be made here. Follow the [Configuration](https://github.com/niclabs/HTCondorLabs/wiki/Configuration) section in this wiki to learn more.
 
 ## Few tests
 
