@@ -33,7 +33,7 @@ Reminder: You have to open the port in all machines in your pool, and have the s
 
 ### Other configurations
 
-Condor allow a lot of different configurations, so a file that lists all of them can be found by `condor_config_doc`. Most likely you won't need any of them, but in case you need them, refer to the official Condor [documentation page](http://research.cs.wisc.edu/htcondor/manual/v8.4/3_3Configuration.html), create a file in `/etc/condor/config.d` and add what you need. You also may add those configurations to any of the 3 existing files, but it is better to have different configurations in its own files.
+Condor allow a lot of different configurations, so a file that lists all of them can be found by `condor_config_doc`. This file is for reference and you don't need to place it directly anywhere, although it is no harm to put it in `/etc/condor`. Most likely you won't need any of them, but in case you need them, refer to the official Condor [documentation page](http://research.cs.wisc.edu/htcondor/manual/v8.4/3_3Configuration.html), create a file in `/etc/condor/config.d` and add what you need. You also may add those configurations to any of the 3 existing files, but it is better to have different configurations in its own files.
 
 # So what to place and where
 
