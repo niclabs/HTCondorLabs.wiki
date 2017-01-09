@@ -10,6 +10,8 @@ Once running in the top section you see the output of `condor_status` command.Th
 
 In the inferior section is the output of the `condor_q` command. It tells all submitted job's current status. You can see what jobs are running, what jobs are waiting to run and what jobs have been stopped or suspended. You can also remove a job from the queue by typing its ID in the box next to 'remove job' button.
 
+Commands displayed in this window are updated every 5 seconds.
+
 ### Job submission
 
 For submitting jobs via the condor GUI, click on the 'Submit Job' button and select the form you want to submit. This is the same as typing from console `condor_submit job_template_name`.
