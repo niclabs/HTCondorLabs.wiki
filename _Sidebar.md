@@ -1,7 +1,7 @@
-[Home](https://github.com/niclabs/HTCondorLabs/wiki)
+**[Home](https://github.com/niclabs/HTCondorLabs/wiki)**
 
-[Getting started](https://github.com/niclabs/HTCondorLabs/wiki/Getting-started)
+**[Getting started](https://github.com/niclabs/HTCondorLabs/wiki/Getting-started)**
 
-[Installation](https://github.com/niclabs/HTCondorLabs/wiki/Installation)
+**[Installation](https://github.com/niclabs/HTCondorLabs/wiki/Installation)**
 
-[Configuration](https://github.com/niclabs/HTCondorLabs/wiki/Configuration)
+**[Configuration](https://github.com/niclabs/HTCondorLabs/wiki/Configuration)**
