@@ -48,3 +48,7 @@ In slave machines:
 * '00personal_condor.config'. Overwrite the existing file if present.
 * '40root_slave.config'. You will have to modify  the `ALLOW_WRITE` variable to refer to your pool host machine.
 * '41shared_port.config'. Place as it is. Modify the port if you want to change it.
+
+**Note 1:** once a new machine is added to the pool, it will not appear immediately in `condor_status`. That is because Condor checks for new machines every 5 minutes, so you can wait, or accelerate the process by calling `condor_restart` in the host machine.
+
+**Note 2:** if changes in the configuration files are done while Condor is running, you will have to reconfigure Condor for the changes to take place, for that use the following command: `condor_reconfig`.
