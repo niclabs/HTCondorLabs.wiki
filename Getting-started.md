@@ -6,9 +6,9 @@ HTCondor is a specialized workload management system for compute-intensive jobs.
 
 You can get condor in the following link [Condor download](http://research.cs.wisc.edu/htcondor/downloads/). Although, as the link says, it is better to go native: [Condor console download](http://research.cs.wisc.edu/htcondor/instructions/). Just select your SO, the version you want to install and follow the instructions.
 
-# Version used in the tests
+# Version used
 
-The tests were made in Condor 8.4.10 for both Ubuntu and Fedora systems. Fedora systems use RedHat 7 64 bits release of Condor.
+All tests were made in Condor 8.4.10 for both Ubuntu and Fedora systems. Fedora systems use RedHat 7 64 bits release of Condor.
 
 # Things to watch out
 
